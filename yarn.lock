@@ -4769,8 +4769,8 @@ q@^1.1.2:
   resolved "https://registry.npmjs.org/q/-/q-1.5.1.tgz"
 
 qs@~6.5.2:
-  version "6.5.2"
-  resolved "https://registry.npmjs.org/qs/-/qs-6.5.2.tgz"
+  version "6.5.6"
+  resolved "https://registry.yarnpkg.com/qs/-/qs-6.5.6.tgz#6def01f8eb79624b32c460fa39221b7e4be79a1a"
 
 query-string@^5.1.1:
   version "5.1.1"
